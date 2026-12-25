@@ -1,5 +1,25 @@
 [
   {
+    "id": 17,
+    "title": "DevOps Project (CI/CD Cloud Workflow)",
+    "category": "Cloud DevOps & CI/CD",
+    "image_url": "https://i.postimg.cc/K8ymBzvN/devopsproject-ci-cd-cloud-workflow-(2).gif",
+    "link": "https://github.com/NOOBGLITCH/devopsproject",
+    "description": "End-to-end DevOps CI/CD pipeline using GitHub Actions, Terraform (S3 remote state, IAM, ECR, ECS Fargate), and multi-stage Docker (node:alpine) to build, push, and deploy a full-stack Node.js + React app on AWS.",
+    "status_badge": "Completed",
+    "tags": ["aws", "terraform", "ecs", "fargate", "ecr", "s3", "iam", "docker", "github-actions", "ci-cd", "devops"]
+  },
+  {
+    "id": 16,
+    "title": "AnimatedGifGen",
+    "category": "Developer Tools & Architecture",
+    "image_url": "https://socialify.git.ci/NOOBGLITCH/animatedgifgen/image?language=1&name=1&owner=1&pattern=Plus&stargazers=1&theme=Dark",
+    "link": "https://github.com/NOOBGLITCH/animatedgifgen",
+    "description": "Interactive animated architecture & CI/CD workflow GIF generator with customizable themes, layouts, icons, and JSON import/export.",
+    "status_badge": "Completed",
+    "tags": ["gif-generator", "architecture-diagram", "devops", "animation", "json", "developer-tools"]
+  },
+  {
   "id": 15,
   "title": "OpenCode Devbox IaC",
   "category": "Cloud DevOps & Infrastructure Automation",
