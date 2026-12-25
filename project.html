@@ -234,13 +234,13 @@
           <a href="${escapeHtml(project.link)}" target="_blank" rel="noopener noreferrer" class="group relative block h-48 overflow-hidden shrink-0">
             <img src="${escapeHtml(project.image_url)}" alt="${escapeHtml(project.title)}" loading="lazy"
               onerror="this.onerror=null;this.src='${FALLBACK_IMG}'"
-              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+              class="w-full h-full object-contain object-center bg-base-300 transition-transform duration-300 group-hover:scale-105" />
             <span class="badge badge-sm badge-neutral absolute top-3 left-3 opacity-90">${escapeHtml(project.category)}</span>
           </a>` : `
           <figure class="relative h-48 overflow-hidden shrink-0">
             <img src="${escapeHtml(project.image_url)}" alt="${escapeHtml(project.title)}" loading="lazy"
               onerror="this.onerror=null;this.src='${FALLBACK_IMG}'"
-              class="w-full h-full object-cover" />
+              class="w-full h-full object-contain object-center bg-base-300" />
             <span class="badge badge-sm badge-neutral absolute top-3 left-3 opacity-90">${escapeHtml(project.category)}</span>
           </figure>`}
           <div class="card-body flex flex-col flex-1 gap-2 p-5">
