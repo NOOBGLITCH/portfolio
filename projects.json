@@ -3,7 +3,7 @@
     "id": 17,
     "title": "DevOps Project (CI/CD Cloud Workflow)",
     "category": "Cloud DevOps & CI/CD",
-    "image_url": "https://i.postimg.cc/RFj748wp/flowgif.gif",
+    "image_url": "https://i.postimg.cc/HsWhK8sz/flowgif.gif",
     "link": "https://github.com/NOOBGLITCH/devopsproject",
     "description": "End-to-end DevOps CI/CD pipeline using GitHub Actions, Terraform (S3 remote state, IAM, ECR, ECS Fargate), and multi-stage Docker (node:alpine) to build, push, and deploy a full-stack Node.js + React app on AWS.",
     "status_badge": "Completed",
