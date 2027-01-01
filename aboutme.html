@@ -1,22 +1,25 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="sunset">
+<html lang="en" data-theme="sunset" class="scroll-smooth">
 
 <head>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <meta charset="UTF-8" />
   <meta name="description"
     content="Jidnyesh Patil's Portfolio - DevOps and Cloud Enthusiast showcasing skills in Docker, Linux, Shell Scripting, Git, and GitHub.">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About Me - Jidnyesh Patil" />
+  <meta property="og:description" content="Jidnyesh Patil - DevOps Engineer showcasing AWS, Docker, Terraform, Ansible, Kubernetes and CI/CD projects." />
+  <meta property="og:image" content="https://jidnyesh.netlify.app/pic4-min.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Me - Jidnyesh Patil</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-  <link href="styles.css" rel="stylesheet" type="text/css" />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3/themes.css" rel="stylesheet" type="text/css" />
   <script src="script.js" defer></script>
 </head>
 
-<body>
+<body class="pb-24 overflow-x-hidden [text-rendering:optimizeLegibility]">
   <div class="navbar bg-base-100 shadow-sm">
     <div class="flex-none">
       <div class="dropdown">
@@ -37,21 +40,21 @@
     </div>
     <div class="navbar-end">
       <a href="https://spoo.me/jidnyeshresume" target="_blank"
-        class="btn btn-outline text-blue-500 border-blue-500 btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Resume📋</a>
+        class="text-blue-500 btn btn-outline btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Resume📋</a>
     </div>
   </div>
 
   <main class="pb-24">
   <div class="flex justify-center py-10">
     <div class="avatar">
-      <div class="ring-primary ring-offset-base-100 w-60 rounded-full ring ring-offset-1">
+      <div class="ring-blue-500 ring-offset-base-100 w-60 rounded-full ring ring-offset-1">
         <img src="pic4-min.png" alt="Jidnyesh Patil" width="240" height="240" />
       </div>
     </div>
   </div>
   <div class="flex justify-center mt-8">
     <a href="#contact_modal"
-      class="btn btn-outline text-blue-500 border-blue-500 btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Contact
+      class="text-blue-500 btn btn-outline btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Contact
       Me 📥</a>
   </div>
 
@@ -61,161 +64,159 @@
       <form id="contact-form">
         <div class="mb-4">
           <iframe src="https://forms.fillout.com/t/hX9pN2f836us" title="Contact form" width="100%" height="450"
-            loading="lazy" style="border:0;max-width:600px;">Loading…</iframe>
+            loading="lazy" class="w-full max-w-[600px] border-0">Loading…</iframe>
         </div>
         <div class="modal-action justify-center">
-          <a href="#" class="btn btn-outline" style="border-color: white;">Close</a>
+          <a href="#" class="btn btn-outline">Close</a>
         </div>
       </form>
     </div>
   </div>
 
   <div class="py-8">
-    <div class="max-w-4xl mx-auto px-4 space-y-8">
-      <div class="mb-8">
-        <h1 class="text-4xl font-bold text-center">
-          Hi, I'm Jidnyesh Patil 👋
-        </h1>
-        <p class="text-lg text-center mt-4">
-          I'm a <strong class="font-bold">DevOps and Cloud Enthusiast</strong>
-          pursuing a Bachelor of Computer Applications (BCA), actively building hands-on expertise in Docker,
-          Linux, shell scripting, and Git. I focus on designing automated workflows and creating scalable,
-          production-ready cloud environments.
+    <div class="max-w-4xl mx-auto px-4 space-y-10">
+
+      <section class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-6 sm:p-8 hover:border-blue-500/50 transition">
+        <h1 class="text-4xl font-bold text-center">Hi, I'm <span class="text-blue-500">Jidnyesh Patil</span> 👋</h1>
+        <p class="text-lg text-center mt-2 opacity-80">DevOps Engineer · Vasai, Maharashtra, India</p>
+        <p class="text-lg text-center mt-4 leading-relaxed">
+          Aspiring <strong class="font-bold">DevOps Engineer</strong> with 10 months of professional IT experience at
+          Teleperformance, supporting 800+ users while maintaining 95%+ SLA compliance. Hands-on experience with AWS,
+          Linux, Docker, Terraform, Ansible, Bash scripting, and GitHub Actions CI/CD through practical projects.
+          Skilled in infrastructure automation, cloud deployments, troubleshooting, and Linux server configuration —
+          passionate about building reliable systems, automating repetitive tasks, and developing scalable cloud solutions.
         </p>
+      </section>
 
-      </div>
-
-      <div class="mb-8">
-        <h2 class="text-2xl font-bold mb-4">⚙️ Skills</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div>
-            <h3 class="font-bold">Web Technologies:</h3>
-            <p>HTML5, JavaScript, PHP</p>
-          </div>
-          <div>
-            <h3 class="font-bold">Frameworks:</h3>
-            <p>Django, Tailwind, React, Bootstrap, CSS</p>
-          </div>
-          <div>
-            <h3 class="font-bold">Tools:</h3>
-            <p>Git, GitHub, Bash, Linux, Docker</p>
-          </div>
-          <div>
-            <h3 class="font-bold">Languages:</h3>
-            <p>English, Hindi, Marathi</p>
-          </div>
+      <section>
+        <h2 class="text-2xl font-bold mb-4">⚙️ <span class="text-blue-500">Skills</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2 space-y-2 pl-5">
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Languages:</h3><p>Python, Bash, YAML, JavaScript</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Cloud:</h3><p>AWS (S3, CloudFront, IAM, EC2, VPC), GCP, Vercel</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Containers &amp; Web:</h3><p>Docker, Docker Compose, Kubernetes, Nginx, Caddy</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Infrastructure as Code:</h3><p>Terraform, Ansible</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">CI/CD:</h3><p>GitHub Actions, CI/CD Pipelines, Jenkins</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Version Control:</h3><p>Git, GitHub, GitLab CLI</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Operating Systems:</h3><p>Linux Administration, Windows 10/11</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Networking:</h3><p>DNS, TCP/IP, SSH, HTTP, LAN, VPC, Monitoring</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Platforms &amp; Tools:</h3><p>FastAPI, Cloudflare, Railway, ServiceNow, Active Directory, Microsoft 365, OpenCode/OpenChamber</p></div>
+          <div class="card bg-base-200 border border-base-content/10 rounded-xl p-4"><h3 class="font-bold text-blue-500">Languages Spoken:</h3><p>English, Hindi, Marathi</p></div>
         </div>
+      </section>
 
-        <div class="mb-8 mt-8">
-          <h2 class="text-2xl font-bold">
-            💼 Experience
-          </h2>
-          <div class="rounded-lg p-2 mt-2">
-            <h3 class="font-bold text-lg">Desktop Support Engineer | 10 Months | APR 25 -
-              FEB26</h3>
+      <section>
+        <h2 class="text-2xl font-bold mb-4">💼 <span class="text-blue-500">Experience</span></h2>
+        <div class="space-y-6">
+          <div class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-5 hover:border-blue-500/50 transition">
+            <h3 class="font-bold text-lg">Technical Analyst – EUC · Progressive Techserve Pvt. Ltd., Mumbai <span class="opacity-60 text-base">Nov 2026 – Present</span></h3>
             <ul class="list-disc pl-5 space-y-2 mt-2">
-              <li>Provided L1/L2 support for 450+ users, resolving hardware, software, and network issues.</li>
-              <li>Handled 30+ daily tickets using ServiceNow with strong SLA performance.</li>
-              <li>Supported Microsoft 365 (Outlook, Teams, OneDrive) and daily user issues.</li>
-              <li>Deployed Windows 10/11 systems</li>
-              <li>Troubleshot LAN, DNS, and IP-related connectivity issues.</li>
+              <li>EUC support for Windows 10/11 desktops/laptops — setup, configuration, and troubleshooting.</li>
+              <li>Microsoft 365 and Active Directory users, resolving incidents via ServiceNow within SLA.</li>
+              <li>Onboarding/offboarding device setup and end-user network issues (LAN, DNS, TCP/IP).</li>
+            </ul>
+          </div>
+          <div class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-5 hover:border-blue-500/50 transition">
+            <h3 class="font-bold text-lg">Desktop Support Engineer (IT Operations) · Teleperformance, Malad, Mumbai <span class="opacity-60 text-base">Apr 2025 – Feb 2026</span></h3>
+            <ul class="list-disc pl-5 space-y-2 mt-2">
+              <li>Tier-1/Tier-2 IT support for 800+ end-users with 95%+ SLA compliance — hardware, software, LAN, DNS, TCP/IP and endpoint issues.</li>
+              <li>Microsoft 365, Active Directory, Group Policy (GPO) and ServiceNow — 30+ incidents and 50+ application issues daily.</li>
+              <li>Standardised Windows 10/11 deployment using bundled images across 150+ devices, improving consistency and onboarding speed.</li>
+              <li>Troubleshot LAN/DNS/IP conflicts for 100+ users, reducing recurring network incidents.</li>
+              <li>Configured GPOs to strengthen endpoint security and standardise enterprise configurations; documented resolutions in ServiceNow.</li>
             </ul>
           </div>
         </div>
+      </section>
 
-        <div class="mb-8 mt-8">
-          <h2 class="text-2xl font-bold p-2 mb-2">
-            🎓 Education
-          </h2>
-          <ul class="list-disc pl-5 space-y-2 mb-8">
-            <li>BCA Manipal University (Ongoing)</li>
-            <li>Diploma in Cloud Computing – Jetking Infotrain, Vasai</li>
-            <li>Diploma in Computer Engineering – MSBTE (76.08%, 2022)</li>
-            <li>SSC – R P Wagh High School (70%, 2017)</li>
+
+
+      <section>
+        <h2 class="text-2xl font-bold mb-4">🎓 <span class="text-blue-500">Education</span></h2>
+        <div class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-5 hover:border-blue-500/50 transition">
+          <ul class="list-disc pl-5 space-y-3">
+            <li><strong>Bachelor of Computer Applications (BCA)</strong> — Manipal University, Jun 2025</li>
+            <li><strong>Diploma in Cloud Computing</strong> — Jetking Infotrain, Vasai (2025)<br><span class="opacity-70 text-sm">AWS, Linux, networking, cloud fundamentals</span></li>
+            <li><strong>Diploma in Computer Engineering</strong> — Viva College (MSBTE)<br><span class="opacity-70 text-sm">76.08% · 2022</span></li>
+            <li><strong>SSC</strong> — R P Wagh High School<br><span class="opacity-70 text-sm">70% · 2017</span></li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold mb-4">📜 <span class="text-blue-500">Certifications</span></h2>
+        <div class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-5 hover:border-blue-500/50 transition">
+          <ul id="about-certificates" class="list-disc pl-5 space-y-3">
+            <li class="opacity-60">Loading certificates…</li>
           </ul>
         </div>
 
+      </section>
 
-        <div class="mb-4">
-          <h2 class="text-2xl font-bold p-2 mb-2">🌐 Interests & 🎯 Hobbies</h2>
-          <ul class="list-disc pl-5 space-y-2 text-lg">
-            <li>
-              <strong class="font-bold">Interests:</strong>
-              💻 Web Development, 🤖 Artificial Intelligence, ☁️ Cloud Infrastructure & Automation
-            </li>
-            <li>
-              <strong class="font-bold">Hobbies:</strong>
-              📖 Reading tech blogs, 🍿 Watching anime, 📚 Reading manga, 🛠️ Exploring new tools
-            </li>
-          </ul>
-        </div>
+      <section>
+        <h2 class="text-2xl font-bold p-2 mb-2">🌐 Interests &amp; 🎯 <span class="text-blue-500">Hobbies</span></h2>
+        <ul class="space-y-3 text-lg">
+          <li class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 sm:p-5 hover:border-blue-500/50 transition"><strong class="font-bold">Interests:</strong> <span class="badge badge-outline badge-primary ml-1">DevOps</span> <span class="badge badge-outline badge-primary ml-1">Cloud Computing</span> <span class="badge badge-outline badge-primary ml-1">Open Source</span></li>
+          <li class="card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 sm:p-5 hover:border-blue-500/50 transition"><strong class="font-bold">Hobbies:</strong> 📖 Reading tech blogs, 🍿 Watching anime, 📚 Reading manga, 🛠️ Exploring new tools</li>
+        </ul>
+      </section>
 
-        <div class="py-8">
-          <div class="max-w-4xl mx-auto px-4 space-y-8">
-            <div class="mb-8">
-              <h2 class="text-2xl font-bold p-2 mb-2">🔗 Connect With Me</h2>
-              <div class="flex gap-4">
-                <a href="https://www.linkedin.com/in/newbienoob/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-                  class="text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-500">
-                  <i class="fa-brands fa-linkedin fa-2x"></i>
-                </a>
-                <a href="https://github.com/NOOBGLITCH" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
-                  class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">
-                  <i class="fa-brands fa-github fa-2x"></i>
-                </a>
-                <a href="https://www.instagram.com/NEWBIENOOBO" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-                  class="text-gray-500 hover:text-pink-600 dark:text-gray-400 dark:hover:text-pink-500">
-                  <i class="fa-brands fa-instagram fa-2x"></i>
-                </a>
-                <a href="https://x.com/NEWBIENOOBO" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"
-                  class="text-gray-500 hover:text-blue-400 dark:text-gray-400 dark:hover:text-blue-300">
-                  <i class="fa-brands fa-twitter fa-2x"></i>
-                </a>
-                <a href="https://telegram.me/newbienoobbot" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
-                  class="text-gray-500 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400">
-                  <i class="fa-brands fa-telegram fa-2x"></i>
-                </a>
-              </div>
-            </div>
-            <div class="mb-4">
-              <h2 class="text-2xl font-bold mb-4">📬 Contact</h2>
-              <ul class="text-lg">
-                <li>✉️ <a href="mailto:jidnyeshspatil@gmail.com" class="hover:underline">jidnyeshspatil@gmail.com</a>
-                </li>
-                <li>📞 <a href="tel:+919834688401" class="hover:underline">9834688401</a></li>
-                <li>📍 Vasai, Maharashtra, India</li>
-              </ul>
-            </div>
-          </div>
+      <section>
+        <h2 class="text-2xl font-bold p-2 mb-2">🔗 <span class="text-blue-500">Connect With Me</span></h2>
+        <div class="flex gap-4">
+          <a href="https://www.linkedin.com/in/newbienoob/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-500"><i class="fa-brands fa-linkedin fa-2x"></i></a>
+          <a href="https://github.com/NOOBGLITCH" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"><i class="fa-brands fa-github fa-2x"></i></a>
+          <a href="https://www.instagram.com/NEWBIENOOBO" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-gray-500 hover:text-pink-600 dark:text-gray-400 dark:hover:text-pink-500"><i class="fa-brands fa-instagram fa-2x"></i></a>
+          <a href="https://x.com/NEWBIENOOBO" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="text-gray-500 hover:text-blue-400 dark:text-gray-400 dark:hover:text-blue-300"><i class="fa-brands fa-twitter fa-2x"></i></a>
+          <a href="https://telegram.me/newbienoobbot" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-gray-500 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400"><i class="fa-brands fa-telegram fa-2x"></i></a>
         </div>
-      </div>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold mb-4">📬 <span class="text-blue-500">Contact</span></h2>
+        <ul class="text-lg space-y-2 card bg-base-200 border-2 border-base-content/10 rounded-2xl p-5">
+          <li>✉️ <a href="mailto:jidnyeshspatil@gmail.com" class="hover:underline">jidnyeshspatil@gmail.com</a></li>
+          <li>📞 <a href="tel:+919834688401" class="hover:underline">+91 9834688401</a></li>
+          <li>📍 Vasai, Maharashtra, India</li>
+        </ul>
+      </section>
+
     </div>
   </div>
   </main>
 
-  <footer>
-    <div class="dock">
+  <footer class="fixed inset-x-0 bottom-0 z-50 pb-[env(safe-area-inset-bottom)]">
+    <div class="dock overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       <a href="index.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-house"></i>
-        <span class="dock-label">Home</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Home</span>
       </a>
 
       <a href="project.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-code"></i>
-        <span class="dock-label">Projects</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Projects</span>
       </a>
 
       <a href="aboutme.html" class="flex flex-col items-center justify-center">
         <i class="fa-regular fa-circle-user"></i>
-        <span class="dock-label">About Me</span>
+        <span class="text-xs whitespace-nowrap leading-tight">About Me</span>
       </a>
 
       <a href="certificates.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-envelope-circle-check"></i>
-        <span class="dock-label">Certificates</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Certificates</span>
       </a>
     </div>
   </footer>
+
+  <script>
+    const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    fetch('certificates.json')
+      .then(r => { if (!r.ok) throw new Error('load failed'); return r.json(); })
+      .then(certs => {
+        document.getElementById('about-certificates').innerHTML = certs.map(cert => `
+          <li><strong>${esc(cert.title)}</strong> — ${esc(cert.issuer)}${cert.category ? ` <span class="badge badge-outline badge-primary badge-sm ml-1">${esc(cert.category)}</span>` : ''}<br><span class="opacity-70 text-sm">${esc((cert.tags || []).join(', '))}</span></li>`).join('');
+      })
+      .catch(() => { document.getElementById('about-certificates').innerHTML = '<li class="opacity-60">Could not load certificates.</li>'; });
+  </script>
 </body>
 
 </html>
