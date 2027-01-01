@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
@@ -33,17 +33,16 @@
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
-  <link href="styles.css" rel="stylesheet" type="text/css" />
-
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3/themes.css" rel="stylesheet" type="text/css" />
+  
   <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <script src="script.js"></script>
 </head>
 
 
-<body>
+<body class="pb-24 overflow-x-hidden [text-rendering:optimizeLegibility]">
   <div class="navbar bg-base-100 shadow-sm">
     <div class="flex-none">
       <div class="dropdown">
@@ -78,14 +77,14 @@
   <html data-theme="sunset">
   <div class="flex justify-center py-10">
     <div class="avatar">
-      <div class="ring-primary ring-offset-base-100 w-75 rounded-full ring ring-offset-1">
+      <div class="ring-blue-500 ring-offset-base-100 w-75 rounded-full ring ring-offset-1">
         <img src="pic4-min.png" />
       </div>
     </div>
   </div>
-  <div class="text-2xl text-center font-bold ">
-    <h1>Jidnyesh Patil</h1>
-    <p>DevOps Engineer Intern</p>
+  <div class="text-center space-y-2 px-4">
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Jidnyesh <span class="text-blue-500">Patil</span></h1>
+    <p class="text-lg sm:text-xl opacity-80">DevOps Engineer Intern</p>
   </div>
   <div class="flex justify-center mt-4">
     <a href="https://spoo.me/jidnyeshresume" target="_blank"
@@ -95,7 +94,7 @@
 
   <div class="flex justify-center mt-8">
     <a href="#contact_modal"
-      class="btn btn-outline text-blue-500 border-blue-500 btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Contact
+      class="text-blue-500 btn btn-outline btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Contact
       Me 📥</a>
 
   </div>
@@ -106,7 +105,7 @@
       <form id="contact-form">
         <div class="mb-4">
           <iframe src="https://forms.fillout.com/t/hX9pN2f836us" width="100%" height="450px" frameborder="0"
-            marginheight="0" marginwidth="0" style="max-width:600px;">Loading…</iframe>
+            marginheight="0" marginwidth="0" class="w-full max-w-[600px]">Loading…</iframe>
         </div>
         <div class="modal-action justify-center">
           <a href="#" class="btn btn-outline">Close</a>
@@ -116,135 +115,164 @@
   </div>
 
   <!-- Skills Grid -->
-  <section id="skills" class="skills-section">
-    <div class="flex text-4xl justify-center mb-8">
-      <button
-        class="text-blue-500 btn btn-outline btn-lg text-2xl hover:shadow-lg hover:scale-105 transition-all duration-200">My
-        Skills</button>
+  <section id="skills" class="py-12 px-4 pb-16 relative overflow-hidden">
+    <div class="flex justify-center mb-8">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-center">My <span class="text-blue-500">Skills</span></h2>
     </div>
 
+    <!-- Skill category filter -->
+    <div class="flex flex-wrap justify-center gap-2 max-w-6xl mx-auto mb-6 px-4" role="group" aria-label="Filter skills by category">
+      <button type="button" class="btn btn-sm rounded-full bg-blue-500 border-blue-500 text-white shadow-lg ring-2 ring-blue-500 ring-offset-2 ring-offset-base-100" data-filter="all" aria-pressed="true"><span class="filter-check">✓ </span>All <span class="badge badge-sm badge-primary-content">21</span></button>
+      <button type="button" class="btn btn-sm rounded-full btn-outline" data-filter="cloud" aria-pressed="false"><span class="filter-check"></span>Cloud <span class="badge badge-sm badge-ghost">3</span></button>
+      <button type="button" class="btn btn-sm rounded-full btn-outline" data-filter="devops" aria-pressed="false"><span class="filter-check"></span>DevOps <span class="badge badge-sm badge-ghost">6</span></button>
+      <button type="button" class="btn btn-sm rounded-full btn-outline" data-filter="infra" aria-pressed="false"><span class="filter-check"></span>Infra &amp; OS <span class="badge badge-sm badge-ghost">5</span></button>
+      <button type="button" class="btn btn-sm rounded-full btn-outline" data-filter="backend" aria-pressed="false"><span class="filter-check"></span>Backend <span class="badge badge-sm badge-ghost">2</span></button>
+      <button type="button" class="btn btn-sm rounded-full btn-outline" data-filter="frontend" aria-pressed="false"><span class="filter-check"></span>Frontend <span class="badge badge-sm badge-ghost">5</span></button>
+    </div>
+    <p id="skill-count" class="text-center text-sm opacity-70 mb-4" aria-live="polite">Showing all 21 skills</p>
+
     <!-- Skills Grid -->
-    <div class="skills-grid">
-      <!-- Individual Skill Cards -->
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" class="skill-icon" />
-        <h3>Docker</h3>
+    <div class="grid grid-cols-2 sm:grid-cols-[repeat(auto-fit,minmax(140px,1fr))] lg:grid-cols-[repeat(auto-fit,minmax(170px,1fr))] gap-4 sm:gap-6 lg:gap-8 max-w-6xl mx-auto mb-16">
+      <!-- Individual Skill Cards -->      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="cloud">
+        <span class="badge badge-primary badge-outline badge-sm">Cloud</span>
+        <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">AWS</h3>
       </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=terraform&theme=dark" alt="Terraform" class="skill-icon" />
-        <h3>Terraform</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="cloud">
+        <span class="badge badge-primary badge-outline badge-sm">Cloud</span>
+        <img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="GCP" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">GCP</h3>
       </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" class="skill-icon" />
-        <h3>GitHub Actions</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="cloud">
+        <span class="badge badge-primary badge-outline badge-sm">Cloud</span>
+        <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Cloudflare</h3>
       </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" class="skill-icon" />
-        <h3>Python</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="devops">
+        <span class="badge badge-primary badge-outline badge-sm">DevOps</span>
+        <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Docker</h3>
       </div>
-
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" class="skill-icon" />
-        <h3>Linux</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="devops">
+        <span class="badge badge-primary badge-outline badge-sm">DevOps</span>
+        <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" alt="Kubernetes" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Kubernetes</h3>
       </div>
-
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" class="skill-icon" />
-        <h3>Git</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="devops">
+        <span class="badge badge-primary badge-outline badge-sm">DevOps</span>
+        <img src="https://skillicons.dev/icons?i=terraform&theme=dark" alt="Terraform" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Terraform</h3>
       </div>
-
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" class="skill-icon" />
-        <h3>GitHub</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="devops">
+        <span class="badge badge-primary badge-outline badge-sm">DevOps</span>
+        <img src="https://skillicons.dev/icons?i=ansible&theme=dark" alt="Ansible" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Ansible</h3>
       </div>
-
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap"
-          class="skill-icon" />
-        <h3>Bootstrap</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="devops">
+        <span class="badge badge-primary badge-outline badge-sm">DevOps</span>
+        <img src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Jenkins</h3>
       </div>
-
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind"
-          class="skill-icon" />
-        <h3>Tailwind</h3>
-      </div>
-
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" class="skill-icon" />
-        <h3>HTML</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="devops">
+        <span class="badge badge-primary badge-outline badge-sm">DevOps</span>
+        <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">GitHub Actions</h3>
       </div>
 
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" class="skill-icon" />
-        <h3>CSS</h3>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="infra">
+        <span class="badge badge-primary badge-outline badge-sm">Infra & OS</span>
+        <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Linux</h3>
+      </div>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="infra">
+        <span class="badge badge-primary badge-outline badge-sm">Infra & OS</span>
+        <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Bash</h3>
+      </div>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="infra">
+        <span class="badge badge-primary badge-outline badge-sm">Infra & OS</span>
+        <img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="Nginx" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Nginx</h3>
       </div>
 
-      <div class="skill-card">
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="infra">
+        <span class="badge badge-primary badge-outline badge-sm">Infra & OS</span>
+        <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Git</h3>
+      </div>
+
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="infra">
+        <span class="badge badge-primary badge-outline badge-sm">Infra & OS</span>
+        <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">GitHub</h3>
+      </div>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="backend">
+        <span class="badge badge-primary badge-outline badge-sm">Backend</span>
+        <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Python</h3>
+      </div>
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="backend">
+        <span class="badge badge-primary badge-outline badge-sm">Backend</span>
+        <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">FastAPI</h3>
+      </div>
+
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="frontend">
+        <span class="badge badge-primary badge-outline badge-sm">Frontend</span>
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">HTML</h3>
+      </div>
+
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="frontend">
+        <span class="badge badge-primary badge-outline badge-sm">Frontend</span>
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">CSS</h3>
+      </div>
+
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="frontend">
+        <span class="badge badge-primary badge-outline badge-sm">Frontend</span>
         <img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript"
-          class="skill-icon" />
-        <h3>JavaScript</h3>
+          class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">JavaScript</h3>
       </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" class="skill-icon" />
-        <h3>AWS</h3>
+
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="frontend">
+        <span class="badge badge-primary badge-outline badge-sm">Frontend</span>
+        <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap"
+          class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Bootstrap</h3>
       </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" alt="Kubernetes" class="skill-icon" />
-        <h3>Kubernetes</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=ansible&theme=dark" alt="Ansible" class="skill-icon" />
-        <h3>Ansible</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins" class="skill-icon" />
-        <h3>Jenkins</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" class="skill-icon" />
-        <h3>Bash</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="Nginx" class="skill-icon" />
-        <h3>Nginx</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" class="skill-icon" />
-        <h3>FastAPI</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" class="skill-icon" />
-        <h3>Cloudflare</h3>
-      </div>
-      <div class="skill-card">
-        <img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="GCP" class="skill-icon" />
-        <h3>GCP</h3>
+
+      <div class="skill-card card bg-base-200 border-2 border-base-content/10 shadow-md rounded-2xl p-4 pt-5 text-center items-center justify-center gap-2 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-primary/60 hover:bg-base-300" data-category="frontend">
+        <span class="badge badge-primary badge-outline badge-sm">Frontend</span>
+        <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind"
+          class="w-12 h-12 object-contain" loading="lazy" />
+        <h3 class="text-base font-bold m-0 leading-tight">Tailwind</h3>
       </div>
     </div>
   </section>
 
 
-  <footer>
-    <div class="dock">
+  <footer class="fixed inset-x-0 bottom-0 z-50 pb-[env(safe-area-inset-bottom)]">
+    <div class="dock overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       <a href="index.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-house"></i>
-        <span class="dock-label">Home</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Home</span>
       </a>
 
       <a href="project.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-code"></i>
-        <span class="dock-label">Projects</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Projects</span>
       </a>
 
       <a href="aboutme.html" class="flex flex-col items-center justify-center">
         <i class="fa-regular fa-circle-user"></i>
-        <span class="dock-label">About Me</span>
+        <span class="text-xs whitespace-nowrap leading-tight">About Me</span>
       </a>
 
       <a href="certificates.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-envelope-circle-check"></i>
-        <span class="dock-label">Certificates</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Certificates</span>
       </a>
     </div>
   </footer>
