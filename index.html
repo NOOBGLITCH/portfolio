@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" data-theme="sunset" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
@@ -43,12 +43,11 @@
 
 
 <body class="pb-24 overflow-x-hidden [text-rendering:optimizeLegibility]">
-  <div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar relative z-50 bg-base-100 shadow-sm">
     <div class="flex-none">
       <div class="dropdown">
-        <div tabindex="0" role="button" class="btn btn-square btn-ghost">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
-            class="inline-block h-5 w-5 stroke-current">
+        <div tabindex="0" role="button" class="btn btn-square btn-ghost" aria-label="Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="inline-block h-5 w-5 stroke-current">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
           </svg>
         </div>
@@ -57,24 +56,18 @@
           <li><a href="aboutme.html">About me</a></li>
           <li><a href="project.html">Projects</a></li>
           <li><a href="certificates.html">Certificates</a></li>
-          <li><a href="https://spoo.me/jidnyeshresume" target="_blank">Resume</a></li>
+          <li><a href="https://spoo.me/jidnyeshresume" target="_blank" rel="noopener noreferrer">Resume📋</a></li>
         </ul>
       </div>
     </div>
     <div class="flex-1">
-      <a href="index.html" class="btn btn-ghost text-xl">
-        My Portfolio
-      </a>
+      <a href="index.html" class="btn btn-ghost text-xl">My Portfolio</a>
     </div>
     <div class="navbar-end">
-      <a href="https://spoo.me/jidnyeshresume" target="_blank"
-        class="text-blue-500 btn btn-outline btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Resume📋</a>
-    </div>
-    <div class="flex-none">
+      <a href="https://spoo.me/jidnyeshresume" target="_blank" rel="noopener noreferrer" class="text-blue-500 btn btn-outline btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Resume📋</a>
     </div>
   </div>
-  </div>
-  <html data-theme="sunset">
+
   <div class="flex justify-center py-10">
     <div class="avatar">
       <div class="ring-blue-500 ring-offset-base-100 w-75 rounded-full ring ring-offset-1">
