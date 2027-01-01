@@ -2,6 +2,10 @@
 
 Welcome to my portfolio website! This site showcases my work, skills, and background. It's built using HTML, CSS, and JavaScript, with heavy use of the DaisyUI component library.
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,linux,githubactions,jenkins,git,github,python,bash,nginx,fastapi,cloudflare,gcp&amp;theme=dark&perline=8" alt="Skills: AWS, Docker, Kubernetes, Terraform, Ansible, Linux, GitHub Actions, Jenkins, Git, GitHub, Python, Bash, nginx, FastAPI, Cloudflare, GCP" width="384" />
+</p>
+
 ## Key Files
 
 * `index.html`: The main page of the portfolio.
