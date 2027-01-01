@@ -1,22 +1,25 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="sunset">
+<html lang="en" data-theme="sunset" class="scroll-smooth">
 
 <head>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <meta charset="UTF-8" />
   <meta name="description"
     content="Jidnyesh Patil's Portfolio - DevOps and Cloud Enthusiast showcasing skills in Docker, Linux, Shell Scripting, Git, and GitHub.">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Certificates - Jidnyesh Patil" />
+  <meta property="og:description" content="Jidnyesh Patil - DevOps Engineer showcasing AWS, Docker, Terraform, Ansible, Kubernetes and CI/CD projects." />
+  <meta property="og:image" content="https://jidnyesh.netlify.app/pic4-min.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Certificates - Jidnyesh Patil</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-  <link href="styles.css" rel="stylesheet" type="text/css" />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3/themes.css" rel="stylesheet" type="text/css" />
   <script src="script.js" defer></script>
 </head>
 
-<body>
+<body class="pb-24 overflow-x-hidden [text-rendering:optimizeLegibility]">
   <div class="navbar bg-base-100 shadow-sm">
     <div class="flex-none">
       <div class="dropdown">
@@ -37,55 +40,55 @@
     </div>
     <div class="navbar-end">
       <a href="https://spoo.me/jidnyeshresume" target="_blank"
-        class="btn btn-soft text-blue-500 border-blue-500 btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Resume📋</a>
+        class="text-blue-500 btn btn-outline btn-lg hover:shadow-lg hover:scale-105 transition-all duration-200">Resume📋</a>
     </div>
   </div>
 
   <main class="flex-grow pb-24">
-    <section class="pt-6 mt-4">
-      <h1 class="text-3xl font-bold text-center mb-1">
-        ✪ Certificates ✪
-      </h1>
-      <p id="certificates-count" class="text-sm opacity-60 text-center mb-2"></p>
+    <section>
+      <div class="flex flex-col items-center gap-2 pt-6 text-center px-4">
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">My <span class="text-blue-500">Certificates</span></h1>
+        <p id="certificates-count" class="text-sm opacity-60"></p>
+      </div>
 
-      <div class="py-4 px-4 md:px-6 max-w-7xl mx-auto w-full">
-        <div class="pb-3">
+      <div class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-content/10 shadow-sm py-4 px-4 md:px-6 w-full">
+        <div class="px-4 mb-6">
           <label class="input input-bordered input-sm flex items-center gap-2 w-full sm:max-w-xs mx-auto">
             <i class="fa-solid fa-magnifying-glass opacity-60"></i>
             <input id="certificate-search" type="search" placeholder="Search certificates, tags..." class="grow" autocomplete="off" />
           </label>
         </div>
         <div id="category-filters"
-          class="flex flex-nowrap gap-2 overflow-x-auto scroll-px-4 pb-2 px-4 justify-start">
+          class="flex flex-nowrap justify-start sm:justify-center gap-2 overflow-x-auto [scrollbar-width:thin] [&::-webkit-scrollbar]:h-2 scroll-px-4 pt-2 pb-3 px-4" role="group" aria-label="Filter certificates by category">
         </div>
       </div>
 
-      <div class="py-8 px-4 md:px-8 max-w-7xl mx-auto w-full">
-        <div id="certificates-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"></div>
+      <div class="pt-10 pb-8 px-4 md:px-8 max-w-7xl mx-auto w-full">
+        <div id="certificates-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-20 items-stretch"></div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="dock">
+  <footer class="fixed inset-x-0 bottom-0 z-50 pb-[env(safe-area-inset-bottom)]">
+    <div class="dock overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       <a href="index.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-house"></i>
-        <span class="dock-label">Home</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Home</span>
       </a>
 
       <a href="project.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-code"></i>
-        <span class="dock-label">Projects</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Projects</span>
       </a>
 
       <a href="aboutme.html" class="flex flex-col items-center justify-center">
         <i class="fa-regular fa-circle-user"></i>
-        <span class="dock-label">About Me</span>
+        <span class="text-xs whitespace-nowrap leading-tight">About Me</span>
       </a>
 
       <a href="certificates.html" class="flex flex-col items-center justify-center">
         <i class="fa-solid fa-envelope-circle-check"></i>
-        <span class="dock-label">Certificates</span>
+        <span class="text-xs whitespace-nowrap leading-tight">Certificates</span>
       </a>
     </div>
   </footer>
@@ -103,7 +106,7 @@
 
     // Loading skeletons
     grid.innerHTML = Array.from({ length: 6 }).map(() => `
-      <div class="card bg-base-100 shadow-sm border h-full overflow-hidden">
+      <div class="card bg-base-200 border-2 border-base-content/10 shadow-md h-full overflow-hidden">
         <div class="skeleton h-56 w-full rounded-none"></div>
         <div class="card-body gap-2 p-5">
           <div class="skeleton h-5 w-3/4"></div>
@@ -142,22 +145,29 @@
         .replace(/'/g, '&#39;');
     }
 
+    const GROUPS = ['Cloud & DevOps', 'Infra & OS', 'Web & Tools', 'Hackathons'];
+    function groupOf(cert) {
+      const c = String(cert.category || '').toLowerCase();
+      if (/cloud|devops/.test(c)) return 'Cloud & DevOps';
+      if (/linux/.test(c)) return 'Infra & OS';
+      if (/hackathon/.test(c)) return 'Hackathons';
+      return 'Web & Tools';
+    }
+
     function renderFilters(certificates) {
       const counts = {};
-      certificates.forEach(c => { counts[c.category] = (counts[c.category] || 0) + 1; });
-      const categories = ['All', ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
+      certificates.forEach(c => { const g = groupOf(c); counts[g] = (counts[g] || 0) + 1; });
+      const categories = ['All', ...GROUPS.filter(g => counts[g])];
 
-      filterContainer.innerHTML = categories.map((category) => `
-        <button
-          type="button"
-          data-category="${escapeHtml(category)}"
-          aria-pressed="${category === activeCategory}"
-          class="btn btn-sm whitespace-nowrap shrink-0 ${category === activeCategory ? 'btn-primary' : 'btn-outline'}"
-        >
-          ${escapeHtml(category)}
-          <span class="badge badge-sm ${category === activeCategory ? 'badge-neutral' : 'badge-ghost'}">${category === 'All' ? certificates.length : counts[category]}</span>
-        </button>
-      `).join('');
+      filterContainer.innerHTML = categories.map((category) => {
+        const active = category === activeCategory;
+        return `
+        <button type="button" data-category="${escapeHtml(category)}" aria-pressed="${active}"
+          class="btn btn-sm rounded-full whitespace-nowrap shrink-0 ${active ? 'bg-blue-500 border-blue-500 text-white shadow-lg ring-2 ring-blue-500 ring-offset-2 ring-offset-base-100' : 'btn-outline'}">
+          <span class="filter-check">${active ? '✓ ' : ''}</span>${escapeHtml(category)}
+          <span class="badge badge-sm ${active ? 'badge-primary-content' : 'badge-ghost'}">${category === 'All' ? certificates.length : counts[category]}</span>
+        </button>`;
+      }).join('');
 
       filterContainer.querySelectorAll('button').forEach(btn => {
         btn.addEventListener('click', () => filterCertificates(btn.dataset.category));
@@ -169,11 +179,15 @@
       filterContainer.querySelectorAll('button').forEach(btn => {
         const isActive = btn.dataset.category === category;
         btn.setAttribute('aria-pressed', isActive);
-        btn.classList.toggle('btn-primary', isActive);
+        ['bg-blue-500', 'border-blue-500', 'text-white'].forEach(c => btn.classList.toggle(c, isActive));
         btn.classList.toggle('btn-outline', !isActive);
+        btn.classList.toggle('shadow-lg', isActive);
+        ['ring-2', 'ring-blue-500', 'ring-offset-2', 'ring-offset-base-100'].forEach(c => btn.classList.toggle(c, isActive));
+        const check = btn.querySelector('.filter-check');
+        if (check) check.textContent = isActive ? '✓ ' : '';
         const badge = btn.querySelector('.badge');
         if (badge) {
-          badge.classList.toggle('badge-neutral', isActive);
+          badge.classList.toggle('badge-primary-content', isActive);
           badge.classList.toggle('badge-ghost', !isActive);
         }
       });
@@ -190,12 +204,12 @@
     function applyFilters() {
       const byCategory = activeCategory === 'All'
         ? allCertificates
-        : allCertificates.filter(c => c.category === activeCategory);
+        : allCertificates.filter(c => groupOf(c) === activeCategory);
 
       const q = searchQuery;
       const filtered = q
         ? byCategory.filter(c =>
-            [c.title, c.issuer, c.category, ...((c.tags) || [])]
+            [c.title, c.issuer, c.category, groupOf(c), ...((c.tags) || [])]
               .join(' ').toLowerCase().includes(q))
         : byCategory;
 
@@ -206,8 +220,8 @@
       if (countEl) {
         const total = allCertificates.length;
         countEl.textContent = certificates.length === total
-          ? `${total} certificates`
-          : `${certificates.length} of ${total} certificates`;
+          ? `Showing all ${total} certificates`
+          : `Showing ${certificates.length} of ${total} certificates${activeCategory !== 'All' ? ' in ' + activeCategory : ''}`;
       }
 
       if (!certificates.length) {
@@ -221,7 +235,7 @@
       }
 
       grid.innerHTML = certificates.map(cert => `
-        <div class="card bg-base-100 shadow-sm border h-full flex flex-col overflow-hidden transition-all duration-200 hover:shadow-lg hover:-translate-y-1">
+        <div class="card bg-base-200 border-2 border-base-content/10 shadow-md h-full flex flex-col overflow-hidden transition duration-200 hover:shadow-xl hover:-translate-y-1 hover:border-primary/60">
           <figure class="h-56 overflow-hidden shrink-0 flex items-center justify-center bg-base-200/50 p-3">
             <img src="${escapeHtml(cert.image_url)}" alt="${escapeHtml(cert.title)}" loading="lazy"
               onerror="this.onerror=null;this.src='${FALLBACK_IMG}'"
@@ -229,11 +243,11 @@
           </figure>
           <div class="card-body flex flex-col flex-1 gap-2 p-5">
             <h2 class="card-title text-base leading-snug select-text">${escapeHtml(cert.title)}</h2>
-            <div class="badge badge-outline badge-info badge-sm select-text">${escapeHtml(cert.category)}</div>
+            <div class="badge badge-outline badge-primary badge-sm select-text">${escapeHtml(cert.category)}</div>
             <p class="text-sm opacity-70 select-text">Issued by ${escapeHtml(cert.issuer)}</p>
 
             <div class="flex flex-wrap gap-1.5 pt-1 select-text">
-              ${(cert.tags || []).map(tag => `<span class="badge badge-sm badge-ghost">${escapeHtml(tag)}</span>`).join('')}
+              ${(cert.tags || []).map(tag => `<span class="badge badge-sm badge-outline">${escapeHtml(tag)}</span>`).join('')}
             </div>
 
             <div class="card-actions justify-end mt-auto pt-3">
